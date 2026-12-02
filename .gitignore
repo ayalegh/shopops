@@ -40,3 +40,14 @@ screenshots
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+
+# Secrets
+.env
+credentials
+*.pem
