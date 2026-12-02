@@ -51,3 +51,4 @@ screenshots
 .env
 credentials
 *.pem
+!docs/screenshots/
