@@ -2,7 +2,6 @@
 *.tfvars
 .terraform
 *.tfstate*
-*.lock.hcl
 *.log
 .vscode
 reports
@@ -52,3 +51,5 @@ screenshots
 credentials
 *.pem
 !docs/screenshots/
+
+desktop.ini
