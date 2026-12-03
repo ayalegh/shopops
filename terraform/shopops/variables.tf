@@ -33,3 +33,39 @@ variable "availability_zones" {
   type        = list(string)
   default     = ["us-east-1a", "us-east-1b"]
 }
+variable "environment" {
+  type    = string
+  default = "dev"
+}
+
+variable "ecr_repositories" {
+  description = "Dépôts ECR à créer"
+  type        = list(string)
+  default     = ["retail-ui", "retail-catalog", "retail-cart", "retail-orders", "retail-checkout"]
+}
+
+variable "eks_version" {
+  description = "Version Kubernetes (à confirmer avec l'enseignante)"
+  type        = string
+  default     = "1.35"
+}
+
+variable "node_instance_type" {
+  type    = string
+  default = "t3.medium"
+}
+
+variable "node_desired_size" {
+  type    = number
+  default = 2
+}
+
+variable "node_min_size" {
+  type    = number
+  default = 1
+}
+
+variable "node_max_size" {
+  type    = number
+  default = 3
+}
